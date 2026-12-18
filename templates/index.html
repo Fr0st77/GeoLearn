@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeoLearn</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="home-page">
+  <main class="home-shell">
+    <div class="brand-mark">G<span>🌍</span></div>
+    <p class="eyebrow">GEOGRAFIE JINAK</p>
+    <h1>Objev svět.</h1>
+    <p class="home-subtitle">Poznávej místa. Všímej si detailů. Nauč se víc.</p>
+
+    <a class="primary-btn play-btn" href="{{ url_for('solo_game') }}">Hrát samostatně <span>↗</span></a>
+    <button class="text-btn" id="show-join" type="button">Připojit se pomocí kódu</button>
+    <a class="teacher-link" href="{{ url_for('teacher') }}">Učitelský režim</a>
+
+    <form class="join-card hidden" id="join-form" method="post" action="{{ url_for('join_game') }}">
+      <label for="player">Tvoje jméno</label>
+      <input id="player" name="player" maxlength="24" placeholder="Např. Alex" required>
+      <label for="code">Kód hry</label>
+      <input id="code" name="code" maxlength="6" placeholder="ABC123" autocomplete="off" required>
+      <button class="primary-btn" type="submit">Připojit se</button>
+      {% if join_error %}<p class="error-text">{{ join_error }}</p>{% endif %}
+    </form>
+    <div class="home-orbit orbit-one"></div><div class="home-orbit orbit-two"></div>
+  </main>
+  <script>
+    const form = document.getElementById('join-form');
+    document.getElementById('show-join').addEventListener('click', () => {
+      form.classList.toggle('hidden');
+      if (!form.classList.contains('hidden')) form.scrollIntoView({block:'nearest', behavior:'smooth'});
+    });
+    document.getElementById('code').addEventListener('input', e => e.target.value = e.target.value.toUpperCase());
+    {% if join_error %}form.classList.remove('hidden');{% endif %}
+  </script>
+</body></html>

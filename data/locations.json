@@ -1,0 +1,1267 @@
+[
+  {
+    "city": "Praha",
+    "country": "Česko",
+    "continent": "Evropa",
+    "region_key": "europe",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "lesson": {
+      "intro": "Praha je hlavní město České republiky a významné politické, kulturní i dopravní centrum střední Evropy. Leží v mírně členité krajině Českého masivu na řece Vltavě.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Česko"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Evropa"
+        },
+        {
+          "label": "Poloha",
+          "value": "střední Evropa, přibližně 50° s. š."
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a centrum služeb, kultury a správy"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Praha leží ve vnitrozemí střední Evropy. Město se rozkládá na Pražské plošině a v údolí Vltavy; krajina je zvlněná a místy ji tvoří výrazné svahy a skalní výchozy. Nadmořská výška se v různých částech města liší."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Převládá mírné podnebí se čtyřmi ročními obdobími. Léta bývají teplá, zimy chladné a srážky se vyskytují během celého roku. Zástavba může vytvářet městský tepelný ostrov, takže centrum bývá za teplých dnů teplejší než okolní krajina."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Nejdůležitější řekou je Vltava, která protéká městem od jihu k severu. Vltava se dále na sever od Prahy vlévá do Labe. Řeka ovlivnila vznik historického jádra, dopravu i podobu pražských nábřeží."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Přirozenou vegetaci oblasti tvořily zejména listnaté lesy, dnes je však krajina výrazně pozměněná člověkem. Ve městě jsou rozsáhlé parky, lesoparky a chráněná území, například v údolích a na skalních svazích."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Praha je nejvýznamnějším správním, vzdělávacím a kulturním centrem Česka. Důležitou roli mají služby, cestovní ruch, univerzity, informační technologie, doprava a státní instituce."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Praha = hlavní město Česka, řeka Vltava, mírné podnebí a členitá krajina Českého masivu. Při určování na mapě hledej polohu ve střední Evropě."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Reykjavík",
+    "country": "Island",
+    "continent": "Evropa",
+    "region_key": "europe",
+    "lat": 64.1466,
+    "lng": -21.9426,
+    "lesson": {
+      "intro": "Reykjavík je hlavní město Islandu na jihozápadním pobřeží ostrova v severním Atlantiku. Island leží na rozhraní litosférických desek a patří k oblastem s výraznou sopečnou a geotermální činností.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Island"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Evropa"
+        },
+        {
+          "label": "Poloha",
+          "value": "jihozápadní Island, severní Atlantik"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a přístav"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Město leží na pobřeží zálivu Faxaflói. Island je ostrov sopečného původu na Středoatlantském hřbetu, kde se od sebe vzdalují Eurasijská a Severoamerická litosférická deska. Krajinu tvoří lávová pole, sopky, plošiny a ledovce."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Reykjavík má chladné oceánské podnebí. Díky vlivu oceánu nejsou zimy tak extrémní, jak by odpovídalo zeměpisné šířce, počasí je však proměnlivé, větrné a často vlhké. Léto je krátké a poměrně chladné."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Island má mnoho krátkých řek, vodopádů, jezer a ledovcových toků. Voda z tajících ledovců a srážek má velký význam pro krajinu i výrobu elektřiny. Pobřeží u Reykjavíku omývá severní Atlantik."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "V okolí se vyskytují mechy, lišejníky, traviny a nízké keře; souvislé lesy jsou na Islandu méně rozšířené. Typické jsou geotermální prameny, horká voda, lávová pole a krajina formovaná ledovci."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Reykjavík soustřeďuje velkou část obyvatel Islandu i většinu státních institucí. Důležité jsou služby, rybolov, cestovní ruch a energetika využívající vodní a geotermální zdroje."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Reykjavík = Island, severní Atlantik, chladné oceánské podnebí, sopky, ledovce a geotermální energie. Výrazným znakem Islandu je poloha na rozhraní litosférických desek."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Lisabon",
+    "country": "Portugalsko",
+    "continent": "Evropa",
+    "region_key": "europe",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "lesson": {
+      "intro": "Lisabon je hlavní město Portugalska na západním okraji Pyrenejského poloostrova. Leží při ústí řeky Tejo do Atlantského oceánu a jeho polohu výrazně ovlivňuje pobřeží.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Portugalsko"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Evropa"
+        },
+        {
+          "label": "Poloha",
+          "value": "západní okraj Pyrenejského poloostrova"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a přístav"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Lisabon leží na severním břehu ústí Teja, které vytváří široký estuár. Město je postavené na několika kopcích, proto má členitý povrch, strmé ulice a vyhlídky. Západně od města se otevírá Atlantský oceán."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Podnebí má středomořské rysy ovlivněné Atlantikem. Léta bývají teplá až horká a suchá, zimy mírné a deštivější. Oceán zmírňuje teplotní výkyvy a pobřeží bývá větrnější než vnitrozemí."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Hlavním vodním prvkem je řeka Tejo, která se před ústím do oceánu rozšiřuje v estuár. Estuár je přechod mezi říčním a mořským prostředím a je důležitý pro přístavní dopravu i vodní ekosystémy."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "V širším regionu se vyskytuje středomořská vegetace, například korkové duby, olivovníky a křoviny. Pobřeží tvoří pláže, útesy a písečné oblasti; v okolí je patrný vliv suchého léta a oceánského větru."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Lisabon je politickým a hospodářským centrem Portugalska. Důležité jsou přístav, služby, cestovní ruch, kultura, vzdělávání a doprava. Historická poloha na námořních trasách přispěla k jeho významu."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Lisabon = západní Evropa, Portugalsko, řeka Tejo, Atlantský oceán a středomořské podnebí s oceánským vlivem."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Řím",
+    "country": "Itálie",
+    "continent": "Evropa",
+    "region_key": "europe",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "lesson": {
+      "intro": "Řím je hlavní město Itálie a leží ve střední části Apeninského poloostrova. Historické město vzniklo v členité krajině při řece Tibeře nedaleko Tyrhénského moře.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Itálie"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Evropa"
+        },
+        {
+          "label": "Poloha",
+          "value": "střední Itálie, Apeninský poloostrov"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a historické centrum"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Řím leží ve vnitrozemí nedaleko západního pobřeží Itálie. Historické jádro se rozkládá na pahorcích v okolí řeky Tibery. Východně od města se zvedají Apeniny, které tvoří páteř Apeninského poloostrova."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Převládá středomořské podnebí: léta jsou horká a sušší, zimy mírné a deštivější. Teploty ovlivňuje blízkost Tyrhénského moře, ale vnitrozemská poloha města může v létě přinášet výrazné horko."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Městem protéká Tibera, která směřuje k Tyrhénskému moři. Řeka byla důležitá pro zásobování vodou, obchod a historický vznik osídlení. V širší oblasti se nachází také menší jezera sopečného původu."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Původní krajina oblasti patří ke středomořskému typu s tvrdolistými keři a stromy. Dnešní Řím je silně urbanizovaný, ale zachovává rozsáhlé parky, zahrady a zelené plochy."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Řím je sídlem italské vlády a významným centrem kultury, vzdělávání a cestovního ruchu. Významnou roli mají státní správa, služby, média a památkový cestovní ruch."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Řím = Itálie, Apeninský poloostrov, řeka Tibera a středomořské podnebí. Východně od města se táhnou Apeniny."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Berlín",
+    "country": "Německo",
+    "continent": "Evropa",
+    "region_key": "europe",
+    "lat": 52.52,
+    "lng": 13.405,
+    "lesson": {
+      "intro": "Berlín je hlavní město Německa v severovýchodní části země. Leží v nížinaté krajině Severoněmecké nížiny, kterou charakterizují řeky, jezera a mírně zvlněný reliéf.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Německo"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Evropa"
+        },
+        {
+          "label": "Poloha",
+          "value": "severovýchodní Německo"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a centrum správy a kultury"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Berlín leží v Severoněmecké nížině, která byla výrazně utvářena pevninským ledovcem. Povrch je převážně rovinatý až mírně zvlněný a v okolí se nacházejí ledovcové tvary, písčité oblasti a nízké pahorky."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Podnebí je mírné a přechodné mezi oceánským a kontinentálním vlivem. Léta bývají teplá, zimy chladné a srážky jsou rozloženy během roku. V porovnání s pobřežím bývají teplotní rozdíly o něco výraznější."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Městem protékají řeky Spréva (Spree) a Havola (Havel). V okolí je mnoho jezer, rybníků a kanálů. Vodní síť je typická pro nížinatou krajinu severovýchodního Německa."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Přirozenou vegetaci tvořily listnaté a smíšené lesy. V okolí města se zachovaly lesy, mokřady a jezera; významné jsou městské parky a chráněné přírodní oblasti."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Berlín je politickým centrem Německa a významným uzlem dopravy, vědy, kultury a služeb. Ve městě působí univerzity, výzkumné instituce i technologické firmy."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Berlín = severovýchod Německa, Severoněmecká nížina, řeky Spréva a Havola, četná jezera a mírné podnebí."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Káhira",
+    "country": "Egypt",
+    "continent": "Afrika",
+    "region_key": "africa",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "lesson": {
+      "intro": "Káhira je hlavní město Egypta v severovýchodní Africe. Leží při řece Nil na přechodu mezi úrodným nilským údolím a rozsáhlými pouštními oblastmi Sahary.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Egypt"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Afrika"
+        },
+        {
+          "label": "Poloha",
+          "value": "severovýchodní Afrika, údolí Nilu"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a centrum nilského regionu"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Káhira leží v dolní části údolí Nilu, jižně od rozsáhlé nilské delty. Město je obklopeno pouštní krajinou a osídlení se soustřeďuje hlavně do údolí a delty, kde jsou vhodnější podmínky pro život."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Převládá horké pouštní podnebí s velmi malým množstvím srážek. Léta jsou velmi horká, zimy mírnější. Vlhkost a teploty mohou v různých částech roku ovlivňovat i proudění vzduchu od Středozemního moře."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Nil je základním vodním zdrojem Egypta. Umožňuje zavlažované zemědělství a soustředění obyvatelstva do úzkého pásu údolí a delty. Bez Nilu by byla většina egyptského území pro husté osídlení velmi obtížná."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Mimo zavlažované plochy převládají pouštní podmínky s řídkou vegetací. Podél Nilu se nacházejí zemědělské plochy, mokřady a pásy zeleně. Výrazný kontrast mezi řekou a pouští je pro Egypt typický."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Káhira je nejvýznamnějším politickým, vzdělávacím a hospodářským centrem Egypta. V regionu se soustřeďují služby, průmysl, doprava, obchod a kulturní instituce. Velká koncentrace obyvatel je spojena s dostupností vody z Nilu."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Káhira = Egypt, severovýchodní Afrika, Nil a pouštní podnebí. Osídlení Egypta se soustřeďuje především podél Nilu a v jeho deltě."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Nairobi",
+    "country": "Keňa",
+    "continent": "Afrika",
+    "region_key": "africa",
+    "lat": -1.2921,
+    "lng": 36.8219,
+    "lesson": {
+      "intro": "Nairobi je hlavní město Keni ve východní Africe. Leží na vysočině nedaleko rovníku, takže jeho podnebí je díky nadmořské výšce mírnější než v nízko položených tropických oblastech.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Keňa"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Afrika"
+        },
+        {
+          "label": "Poloha",
+          "value": "východní Afrika, poblíž rovníku"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a regionální dopravní centrum"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Nairobi leží na Keňské vysočině přibližně v nadmořské výšce 1 700 metrů. Oblast má zvlněný povrch a leží na východní straně Východoafrické příkopové propadliny. V širším regionu se zvedají sopečné a tektonicky utvářené horské oblasti."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Město má tropické vysokohorské podnebí. Díky výšce nad mořem zde nebývá takové horko jako v nížinách na rovníku. Typické jsou dvě období dešťů a dvě sušší období, i když jejich průběh se může mezi roky lišit."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Městem a jeho okolím protékají menší řeky a potoky, které odvádějí vodu z vysočiny. V širší oblasti východní Afriky jsou důležité řeky a jezera spojené s Východoafrickou příkopovou propadlinou."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Původní vegetaci tvořily travnaté a křovinaté savany s rozptýlenými stromy. Na okraji města leží Národní park Nairobi, kde se chrání savanová krajina a žijí velcí afričtí savci v blízkosti velkoměsta."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Nairobi je významným centrem východní Afriky. Důležité jsou služby, obchod, doprava, vzdělávání, technologie a mezinárodní instituce. Rychlý růst města přináší také dopravní a infrastrukturní výzvy."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Nairobi = Keňa, východní Afrika, poloha poblíž rovníku, ale ve vyšší nadmořské výšce. Okolní krajina je typická savanami."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Dakar",
+    "country": "Senegal",
+    "continent": "Afrika",
+    "region_key": "africa",
+    "lat": 14.7167,
+    "lng": -17.4677,
+    "lesson": {
+      "intro": "Dakar je hlavní město Senegalu na poloostrově Kapverdy, který vybíhá do Atlantského oceánu a tvoří nejzápadnější část africké pevniny.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Senegal"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Afrika"
+        },
+        {
+          "label": "Poloha",
+          "value": "západní Afrika, pobřeží Atlantiku"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a důležitý přístav"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Dakar leží na poloostrově Kapverdy na západním okraji Senegalu. Pobřeží je členité a zahrnuje zátoky, pláže i skalnaté úseky. Západní poloha je důležitá pro námořní dopravu mezi Afrikou, Evropou a Amerikou."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Převládá teplé tropické suché až polosuché podnebí, které zmírňuje Atlantický oceán. Výrazné je střídání období dešťů a sucha. Pobřežní proudění a pasáty ovlivňují teploty i vlhkost vzduchu."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Dakar leží přímo u Atlantského oceánu. V okolí se vyskytují pobřežní laguny a mělké vodní plochy. V širším Senegalu je významná řeka Senegal na severu a řeka Gambie na jihu země."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Region přechází od pobřežních ekosystémů k suché savaně a oblasti Sahelu. Vyskytují se traviny, keře a baobaby. Pobřeží je významné také pro mořské ekosystémy a rybolov."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Dakar je správním, obchodním a dopravním centrem Senegalu. Zásadní roli má přístav, rybolov, služby, průmysl a regionální doprava. Město je důležitým kulturním centrem západní Afriky."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Dakar = Senegal, západní Afrika a nejzápadnější výběžek kontinentu. Město leží u Atlantského oceánu v oblasti přechodu k Sahelu."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Tokio",
+    "country": "Japonsko",
+    "continent": "Asie",
+    "region_key": "asia",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "lesson": {
+      "intro": "Tokio je hlavní město Japonska na východním pobřeží ostrova Honšú. Leží v Kantoské nížině u Tokijského zálivu a patří k nejvýznamnějším světovým metropolitním oblastem.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Japonsko"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Asie"
+        },
+        {
+          "label": "Poloha",
+          "value": "východní pobřeží ostrova Honšú"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a centrum technologií a služeb"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Tokio leží v Kantoské nížině na východě ostrova Honšú. Na západě se terén zvedá směrem k horským oblastem Japonska, na východě se otevírá Tokijský záliv a Tichý oceán. Nížina poskytla prostor pro rozsáhlé městské osídlení."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Tokio má vlhké subtropické podnebí. Léta jsou horká a vlhká, zimy poměrně mírné až chladné. V létě přichází období dešťů a později mohou oblast zasahovat tropické cyklony, označované v západním Pacifiku jako tajfuny."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Tokio leží u Tokijského zálivu a protéká jím několik řek, z nichž nejznámější je Sumida. Pobřežní poloha je důležitá pro přístavy, dopravu i ochranu před povodněmi a bouřemi."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Původní krajina nížiny byla tvořena lesy, mokřady a říčními nivami. Dnes převládá městská zástavba, ale zachovaly se parky, zahrady a zelené pásy. Japonsko je díky poloze na aktivním rozhraní desek ohroženo zemětřeseními."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Tokio je mimořádně významným centrem financí, obchodu, výzkumu, technologií, dopravy a kultury. Hustá zástavba a rozsáhlá veřejná doprava patří k typickým znakům metropolitní oblasti."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Tokio = Japonsko, ostrov Honšú, Tokijský záliv, vlhké subtropické podnebí a vysoká seizmická aktivita."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Bangkok",
+    "country": "Thajsko",
+    "continent": "Asie",
+    "region_key": "asia",
+    "lat": 13.7563,
+    "lng": 100.5018,
+    "lesson": {
+      "intro": "Bangkok je hlavní město Thajska v nížině řeky Čao Phrája v jihovýchodní Asii. Leží nedaleko Thajského zálivu a jeho krajinu výrazně ovlivňují monzunové srážky a říční delta.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Thajsko"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Asie"
+        },
+        {
+          "label": "Poloha",
+          "value": "střední Thajsko, nížina Čao Phráji"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a centrum obchodu a dopravy"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Bangkok leží v nízko položené, ploché krajině dolního toku řeky Čao Phrája. V okolí se rozkládá úrodná nížina, která přechází do delty a pobřežních oblastí Thajského zálivu. Nízká nadmořská výška zvyšuje zranitelnost vůči záplavám."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Převládá tropické monzunové podnebí. Teploty jsou vysoké po většinu roku; střídá se období dešťů spojené s jihozápadním monzunem a sušší období. Vlhkost vzduchu bývá vysoká."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Hlavní řekou je Čao Phrája, která protéká městem a ústí do Thajského zálivu. Kanály, tradičně zvané khlongy, sloužily k dopravě, odvodnění i zásobování vodou. Záplavy jsou významným přírodním rizikem."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Původní nížinnou krajinu tvořily mokřady, říční nivy a tropická vegetace. V širší pobřežní oblasti se vyskytují mangrovy. Rozšiřování města a změny vodního režimu výrazně proměnily přírodní prostředí."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Bangkok je politickým, hospodářským a dopravním centrem Thajska. Důležité jsou služby, obchod, průmysl, cestovní ruch a říční i námořní doprava. Rychlá urbanizace vytváří tlak na dopravu a vodní infrastrukturu."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Bangkok = Thajsko, jihovýchodní Asie, nížina řeky Čao Phrája a tropické monzunové podnebí. Typickým rizikem jsou povodně."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Soul",
+    "country": "Jižní Korea",
+    "continent": "Asie",
+    "region_key": "asia",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "lesson": {
+      "intro": "Soul je hlavní město Jižní Koreje na severozápadě Korejského poloostrova. Leží v údolní kotlině řeky Hangang, kterou obklopují nižší hory a pahorkatiny.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Jižní Korea"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Asie"
+        },
+        {
+          "label": "Poloha",
+          "value": "severozápad Korejského poloostrova"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a centrum technologií a průmyslu"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Soul leží v povodí řeky Hangang v severozápadní části Jižní Koreje. Město obklopují zalesněné hory a kopce, zatímco údolí řeky poskytlo prostor pro husté osídlení a dopravní koridory."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Podnebí má vlhké kontinentální a monzunové rysy. Léta jsou horká, vlhká a deštivá, zatímco zimy bývají chladné a sušší. Výrazné sezónní rozdíly souvisejí s monzunovým prouděním a kontinentálním vlivem."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Nejdůležitější řekou je Hangang, která protéká městem a pokračuje směrem k Žlutému moři. Řeka je důležitá pro zásobování vodou, rekreaci i podobu městské krajiny."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "V horách kolem města se zachovaly listnaté a smíšené lesy. Samotné město je silně urbanizované, ale řeka, parky a horské svahy vytvářejí zelené koridory. Oblast může zasahovat silné letní deště."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Soul je centrem státní správy, vzdělávání, médií, financí a moderních technologií. Metropolitní oblast patří k nejdůležitějším hospodářským regionům východní Asie."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Soul = Jižní Korea, Korejský poloostrov, řeka Hangang a výrazné střídání horkého deštivého léta a chladné zimy."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Kathmandu",
+    "country": "Nepál",
+    "continent": "Asie",
+    "region_key": "asia",
+    "lat": 27.7172,
+    "lng": 85.324,
+    "lesson": {
+      "intro": "Káthmándú je hlavní město Nepálu v údolí obklopeném pahorkatinou na jižním okraji Himálaje. Nepál je známý mimořádnými výškovými rozdíly od nížin až po nejvyšší horské vrcholy světa.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Nepál"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Asie"
+        },
+        {
+          "label": "Poloha",
+          "value": "centrální Nepál, Káthmándské údolí"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a vstupní centrum do Himálaje"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Káthmándú leží v mezihorské kotlině přibližně 1 400 metrů nad mořem. Údolí obklopují pahorky a dále na sever se zvedá Himálaj. Vysoké hory jsou výsledkem srážky Indické a Eurasijské litosférické desky."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Podnebí je ovlivněno nadmořskou výškou a monzunem. Léta jsou teplá a deštivá, zimy chladnější a sušší. Srážky jsou výrazně sezónní a jejich množství roste směrem k jižním svahům Himálaje."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Údolím protéká řeka Bagmati a její přítoky. Řeky odvádějí vodu z okolních svahů a během monzunu mohou výrazně stoupat. Vodní režim je důležitý pro zemědělství i městské zásobování."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "V nižších polohách se vyskytují subtropické a mírné lesy, výše přecházejí do horských ekosystémů. V samotném údolí je přírodní prostředí silně změněné zemědělstvím a zástavbou."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Káthmándú je politickým, kulturním a hospodářským centrem Nepálu. Důležité jsou služby, řemesla, obchod a cestovní ruch spojený s kulturním dědictvím i výpravami do Himálaje. Oblast je seismicky aktivní."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Káthmándú = Nepál, Himálaj, mezihorské údolí, monzunové srážky a řeka Bagmati. Nepál má mimořádné výškové rozdíly."
+        }
+      ]
+    }
+  },
+  {
+    "city": "New York",
+    "country": "USA",
+    "continent": "Severní Amerika",
+    "region_key": "north_america",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "lesson": {
+      "intro": "New York leží na severovýchodním pobřeží Spojených států amerických u Atlantského oceánu. Jeho přístavní poloha při ústí řek Hudson a East River přispěla k rozvoji jednoho z nejvýznamnějších světových měst.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Spojené státy americké"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Severní Amerika"
+        },
+        {
+          "label": "Poloha",
+          "value": "severovýchod USA, pobřeží Atlantiku"
+        },
+        {
+          "label": "Význam",
+          "value": "globální centrum financí, kultury a dopravy"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "New York leží na pobřeží Atlantského oceánu, kde se řeka Hudson a další vodní ramena spojují s mořskými zálivy a průlivy. Město tvoří pět správních obvodů a rozkládá se na ostrovech i pevnině. Pobřežní poloha je výhodná pro přístav."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Podnebí je vlhké subtropické s výraznými ročními obdobími. Léta bývají teplá a vlhká, zimy chladné a občas sněhové. Počasí ovlivňuje Atlantik i vzduchové hmoty přicházející z vnitrozemí Severní Ameriky."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Významné jsou řeky Hudson a East River a také záliv New York Bay. Pobřežní průlivy a přístavy dlouhodobě umožňují námořní dopravu a obchod. Město musí řešit také rizika pobřežních bouří a záplav."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Původní oblast patřila do pásma listnatých a smíšených lesů mírného pásu. Přírodní plochy dnes tvoří hlavně parky, pobřežní mokřady a chráněné části ostrovů. Velká část krajiny je přeměněna hustou zástavbou."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "New York je významným světovým centrem financí, médií, kultury, obchodu a mezinárodní dopravy. Jeho obyvatelstvo je kulturně velmi rozmanité a město má silné vazby na globální ekonomiku."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "New York = severovýchod USA, Atlantský oceán, řeka Hudson, přístavní poloha a vlhké subtropické podnebí."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Mexico City",
+    "country": "Mexiko",
+    "continent": "Severní Amerika",
+    "region_key": "north_america",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "lesson": {
+      "intro": "Mexico City je hlavní město Mexika ve vysoké kotlině na Mexické plošině. Leží ve výšce přes dva tisíce metrů nad mořem a je obklopeno horskými pásmy a sopečnými vrcholy.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Mexiko"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Severní Amerika"
+        },
+        {
+          "label": "Poloha",
+          "value": "střední Mexiko, Mexická plošina"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a politické a kulturní centrum"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Město leží v kotlině Mexického údolí na Mexické plošině, přibližně 2 200 metrů nad mořem. Kotlinu obklopují pohoří a vysoké sopky. Oblast vznikla v tektonicky a sopečně aktivním prostředí."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Díky vysoké nadmořské výšce má město mírnější teploty než tropické nížiny ve stejné zeměpisné šířce. Převládá subtropické vysokohorské podnebí s teplejším obdobím dešťů v létě a sušší zimou."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Kotlina byla historicky soustavou jezer, z nichž nejznámější bylo jezero Texcoco. Velká část mokřadů byla odvodněna a zastavěna. Zásobování vodou a odvod srážek jsou proto důležitými městskými tématy."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Na okolních svazích se vyskytují borové a dubové lesy, výše horské ekosystémy. V kotlině byla původně jezerní a mokřadní krajina. Dnes přírodní prostředí výrazně ovlivňuje rozsáhlá zástavba a znečištění ovzduší."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Mexico City je politickým, kulturním a hospodářským centrem Mexika. Důležité jsou služby, průmysl, vzdělávání a doprava. Město čelí problémům spojeným s dopravní zátěží, kvalitou ovzduší, vodou a zemětřeseními."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Mexico City = Mexiko, vysoká nadmořská výška, uzavřená kotlina, sopečné okolí a mírnější vysokohorské podnebí."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Vancouver",
+    "country": "Kanada",
+    "continent": "Severní Amerika",
+    "region_key": "north_america",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "lesson": {
+      "intro": "Vancouver leží na jihozápadním pobřeží Kanady u Tichého oceánu. Město se nachází mezi pobřežními vodami a horským pásmem Kordiller, což výrazně ovlivňuje místní klima i krajinu.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Kanada"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Severní Amerika"
+        },
+        {
+          "label": "Poloha",
+          "value": "jihozápad Kanady, pobřeží Pacifiku"
+        },
+        {
+          "label": "Význam",
+          "value": "přístav a centrum služeb a obchodu"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Vancouver leží v oblasti dolního toku řeky Fraser u průlivu Strait of Georgia. Na severu a východě se zvedají Pobřežní hory, které vytvářejí výrazné převýšení mezi oceánem a vnitrozemím."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Převládá mírné oceánské podnebí. Zimy jsou relativně mírné a deštivé, léta spíše teplá a sušší. Pobřežní poloha a vlhký vzduch od Pacifiku přinášejí časté srážky, zejména v chladné části roku."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Významná je řeka Fraser, která ústí do průlivu Strait of Georgia. Pobřeží je členité a tvoří je zálivy, ostrovy a přístavní plochy. Voda z hor je důležitá pro zásobování i ekosystémy."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "V regionu přirozeně převládají vlhké lesy mírného pásu s jehličnatými stromy. Blízkost hor, lesů a oceánu vytváří rozmanité prostředí a umožňuje různé venkovní aktivity."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Vancouver je důležitým přístavem pro obchod s oblastí Tichého oceánu. Významné jsou služby, doprava, filmová produkce, technologie a cestovní ruch. Město je také důležitou branou do západní Kanady."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Vancouver = pacifické pobřeží Kanady, řeka Fraser, Pobřežní hory a mírné oceánské podnebí s deštivými zimami."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Havana",
+    "country": "Kuba",
+    "continent": "Severní Amerika",
+    "region_key": "north_america",
+    "lat": 23.1136,
+    "lng": -82.3666,
+    "lesson": {
+      "intro": "Havana je hlavní město Kuby na severozápadním pobřeží ostrova u Mexického zálivu. Kuba je největším ostrovem Karibiku a leží v oblasti tropického podnebí a hurikánových drah.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Kuba"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Severní Amerika – Karibik"
+        },
+        {
+          "label": "Poloha",
+          "value": "severozápadní pobřeží Kuby"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a námořní přístav"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Havana leží na severozápadním pobřeží Kuby u Floridského průlivu a Mexického zálivu. Pobřeží tvoří zátoky, útesy a nízké pobřežní oblasti. Vnitrozemí Kuby je převážně nížinaté až pahorkaté, s horskými oblastmi hlavně na jihovýchodě ostrova."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Převládá tropické podnebí s teplým počasím po celý rok. Střídá se sušší zimní období a deštivější léto. V oblasti Karibiku se v části roku mohou tvořit tropické cyklony a hurikány."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Havanu omývá Mexický záliv a pobřežní vody Karibiku. Kuba má řadu kratších řek, které většinou pramení ve vnitrozemských pahorkatinách a rychle míří k pobřeží. Pobřežní ekosystémy jsou citlivé na bouře a změny hladiny moře."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Na Kubě se vyskytují tropické lesy, savanové plochy, mangrovy a korálové útesy. V okolí Havany je krajina výrazně ovlivněná městskou zástavbou a zemědělstvím."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Havana je politickým, kulturním a hospodářským centrem Kuby. Důležité jsou služby, přístav, kultura a cestovní ruch. Historické centrum je významnou památkovou oblastí."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Havana = Kuba, Karibik, tropické podnebí, pobřeží Mexického zálivu a riziko tropických cyklonů."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Rio de Janeiro",
+    "country": "Brazílie",
+    "continent": "Jižní Amerika",
+    "region_key": "south_america",
+    "lat": -22.9068,
+    "lng": -43.1729,
+    "lesson": {
+      "intro": "Rio de Janeiro leží na jihovýchodním pobřeží Brazílie u Atlantského oceánu. Město je známé členitým pobřežím, zálivy a strmými žulovými vrchy, které vystupují přímo z městské krajiny.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Brazílie"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Jižní Amerika"
+        },
+        {
+          "label": "Poloha",
+          "value": "jihovýchodní pobřeží Brazílie"
+        },
+        {
+          "label": "Význam",
+          "value": "přístav, turistické a kulturní centrum"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Rio leží u zátoky Guanabara na pobřeží Atlantského oceánu. Krajina je výrazně členitá: pobřežní nížiny přecházejí do strmých žulových a rulových vrchů. Mezi známé přírodní dominanty patří Cukrová homole a Corcovado."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Podnebí je tropické až vlhké subtropické s teplými až horkými léty a mírnějšími zimami. V létě bývá více srážek a vysoká vlhkost. Pobřeží a oceán zmírňují některé teplotní výkyvy."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Město leží u Atlantského oceánu a zátoky Guanabara. Členité pobřeží vytváří přirozené přístavní prostory, ale také citlivé pobřežní ekosystémy. Řeky z okolních svahů stékají do zálivů a oceánu."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Původní vegetací oblasti byl atlantský tropický les, který byl rozsáhle přeměněn zástavbou. Zbytky lesa se zachovaly v chráněných územích, například v národním parku Tijuca. V okolí se vyskytují tropické a subtropické druhy rostlin."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Rio je významným centrem služeb, kultury, cestovního ruchu, přístavní dopravy a průmyslu. Rozdíly mezi jednotlivými čtvrtěmi ukazují výrazné sociální a prostorové nerovnosti velkoměsta."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Rio de Janeiro = jihovýchodní Brazílie, Atlantský oceán, zátoka Guanabara, strmé žulové vrchy a zbytky atlantského tropického lesa."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "continent": "Jižní Amerika",
+    "region_key": "south_america",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "lesson": {
+      "intro": "Buenos Aires je hlavní město Argentiny na západním břehu estuáru Río de la Plata. Leží na okraji rozsáhlých a úrodných pamp, které patří k nejvýznamnějším zemědělským oblastem Jižní Ameriky.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Argentina"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Jižní Amerika"
+        },
+        {
+          "label": "Poloha",
+          "value": "východní Argentina, ústí Río de la Plata"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a významný přístav"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Buenos Aires leží v rovinaté oblasti Pampy u širokého estuáru Río de la Plata, který vzniká soutokem velkých jihoamerických řek Paraná a Uruguay. Okolní krajina je převážně nížinatá a vhodná pro zemědělství."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Převládá vlhké subtropické podnebí. Léta jsou teplá až horká, zimy mírné a srážky se vyskytují po celý rok. Otevřená nížina umožňuje pronikání vzduchových hmot z různých částí kontinentu."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Río de la Plata je široký estuár, nikoli běžná říční delta. Vzniká spojením řek Paraná a Uruguay a ústí do Atlantského oceánu. Je důležitou dopravní cestou a zdrojem vody pro okolní region."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Pampy jsou úrodné travnaté nížiny, které byly z velké části přeměněny na pole a pastviny. Původní travinné ekosystémy ustoupily intenzivnímu zemědělství, zejména pěstování plodin a chovu dobytka."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Buenos Aires je politickým a hospodářským centrem Argentiny. Význam má přístav, obchod, finanční služby, průmysl a kultura. Metropolitní oblast soustřeďuje velkou část obyvatel a ekonomických aktivit země."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Buenos Aires = Argentina, Río de la Plata, pampy a vlhké subtropické podnebí. Estuár je široké ústí řek do moře."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Lima",
+    "country": "Peru",
+    "continent": "Jižní Amerika",
+    "region_key": "south_america",
+    "lat": -12.0464,
+    "lng": -77.0428,
+    "lesson": {
+      "intro": "Lima je hlavní město Peru na pobřeží Tichého oceánu. Leží v suchém pásu západního pobřeží Jižní Ameriky, kde se pouštní nížina setkává s úpatím And.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Peru"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Jižní Amerika"
+        },
+        {
+          "label": "Poloha",
+          "value": "západní Peru, pobřeží Pacifiku"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a největší hospodářské centrum země"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Lima leží na pobřežní pouštní nížině mezi Tichým oceánem a západními svahy And. Pobřežní pás je úzký a suchý, zatímco směrem do vnitrozemí se terén rychle zvedá do vysokých hor."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Lima má mimořádně suché pobřežní pouštní podnebí. Srážek je velmi málo, ale v chladnější části roku se často objevuje nízká oblačnost a mlha zvaná garúa. Studený Humboldtův proud podél pobřeží ochlazuje vzduch a omezuje výpar."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Městem a okolím protékají řeky Rímac, Chillón a Lurín, které přivádějí vodu z And k pobřeží. Jejich údolí umožňují zemědělství a zásobování města, které jinak leží v suché oblasti."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Přirozenou krajinou je pobřežní poušť s řídkou vegetací. Zelené pásy se soustřeďují do říčních údolí. V okolí se mohou vyskytovat zvláštní mlžné ekosystémy závislé na vlhkosti z oceánského vzduchu."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Lima je správním, obchodním a průmyslovým centrem Peru. Důležité jsou služby, přístavní doprava, výroba a vzdělávání. Město čelí nedostatku vody, rychlé urbanizaci a seizmickému riziku spojenému se subdukcí desky Nazca pod Jihoamerickou desku."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Lima = Peru, pobřeží Tichého oceánu, pouštní klima, studený Humboldtův proud a řeky stékající z And."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Santiago",
+    "country": "Chile",
+    "continent": "Jižní Amerika",
+    "region_key": "south_america",
+    "lat": -33.4489,
+    "lng": -70.6693,
+    "lesson": {
+      "intro": "Santiago je hlavní město Chile v centrální části země. Leží v podélném údolí mezi Andami a Pobřežním pohořím, v oblasti přechodu mezi suchými a vlhčími částmi Chile.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Chile"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Jižní Amerika"
+        },
+        {
+          "label": "Poloha",
+          "value": "střední Chile, centrální údolí"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a správní centrum"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Santiago leží v centrálním údolí Chile mezi Andami na východě a Pobřežním pohořím na západě. Vysoké Andy tvoří výraznou přírodní hranici a ovlivňují proudění vzduchu i vodní režim regionu."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Podnebí má středomořský charakter: léta jsou teplá až horká a suchá, zimy chladnější a deštivější. Srážky jsou soustředěny hlavně do zimních měsíců. V letech s nedostatkem srážek se výrazně projevuje sucho."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Městem protéká řeka Mapocho, která patří do povodí řeky Maipo. Voda z And je důležitá pro zásobování, zemědělství a zavlažování. Zásoby vody závisí na srážkách a sněhové pokrývce v horských oblastech."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Přirozená vegetace centrálního Chile je přizpůsobena suchému létu a vlhčí zimě. Vyskytují se tvrdolisté křoviny a řídké lesy. Ve vyšších polohách And se mění vegetační pásma podle nadmořské výšky."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Santiago je hlavním centrem státní správy, financí, průmyslu a služeb Chile. Centrální oblast je důležitá také pro zemědělství a vinařství. Chile leží na aktivním rozhraní desek, proto zde hrozí silná zemětřesení."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Santiago = Chile, centrální údolí mezi Andami a Pobřežním pohořím, středomořské podnebí a řeka Mapocho."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Sydney",
+    "country": "Austrálie",
+    "continent": "Austrálie a Oceánie",
+    "region_key": "oceania",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "lesson": {
+      "intro": "Sydney leží na jihovýchodním pobřeží Austrálie u Tasmanova moře. Město vzniklo kolem rozsáhlého přírodního přístavu Port Jackson a jeho obyvatelstvo i hospodářství jsou silně spojeny s pobřežím.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Austrálie"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Austrálie a Oceánie"
+        },
+        {
+          "label": "Poloha",
+          "value": "jihovýchodní pobřeží Austrálie"
+        },
+        {
+          "label": "Význam",
+          "value": "významné centrum služeb, dopravy a kultury"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Sydney leží na pobřeží Tasmanova moře v Novém Jižním Walesu. Pobřeží je členité, s mnoha zátokami, plážemi a skalnatými výběžky. Vnitrozemí směrem na západ postupně přechází k plošinám a pohořím Velkého předělového pohoří."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Podnebí je vlhké subtropické. Léta jsou teplá až horká, zimy mírné a srážky se vyskytují během celého roku. Pobřežní poloha zmírňuje teplotní extrémy, ale město může zasahovat horko, sucho i přívalové deště."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Přirozený přístav Port Jackson patří k hlavním geografickým znakům města. Oblastí protéká několik řek a vodních toků, které ústí do pobřežních zálivů. Pobřežní vody jsou důležité pro dopravu, rekreaci a ekosystémy."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "V regionu rostou především eukalyptové lesy a křovinatá společenstva. V okolí města se nacházejí národní parky a chráněné pobřežní oblasti. Australská příroda je charakteristická vysokým podílem endemických druhů."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Sydney je jedním z hlavních hospodářských a kulturních center Austrálie. Významné jsou finanční služby, přístav, doprava, vzdělávání, média a cestovní ruch."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Sydney = jihovýchodní Austrálie, Tasmanovo moře, přírodní přístav Port Jackson, eukalyptové lesy a vlhké subtropické podnebí."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Auckland",
+    "country": "Nový Zéland",
+    "continent": "Austrálie a Oceánie",
+    "region_key": "oceania",
+    "lat": -36.8509,
+    "lng": 174.7645,
+    "lesson": {
+      "intro": "Auckland leží na Severním ostrově Nového Zélandu na úzké šíji mezi přístavy Waitematā a Manukau. Město je postaveno na sopečném poli a obklopuje ho pobřeží Tichého oceánu a Tasmanova moře.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Nový Zéland"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Austrálie a Oceánie"
+        },
+        {
+          "label": "Poloha",
+          "value": "Severní ostrov, jihozápadní Pacifik"
+        },
+        {
+          "label": "Význam",
+          "value": "největší městské centrum země a přístav"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Auckland leží na úzkém pásu pevniny mezi přístavy Waitematā a Manukau. V okolí se nacházejí sopečné kužely a pozůstatky lávových proudů. Nový Zéland leží v oblasti styku Pacifické a Australské litosférické desky."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Převládá mírné oceánské podnebí. Léta jsou teplá a vlhká, zimy mírné a deštivější. Oceán způsobuje menší teplotní rozdíly během roku a počasí může být rychle proměnlivé."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Město je obklopeno dvěma velkými přístavy, které se otevírají k Tichému oceánu a Tasmanovu moři. Pobřeží, zátoky a ostrovy jsou důležité pro dopravu, rekreaci a mořské ekosystémy."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Původní vegetaci tvořily lesy mírného pásu, mokřady a pobřežní ekosystémy. Sopečné kužely dnes často slouží jako parky a vyhlídky. Region má také citlivé pobřežní a mořské prostředí."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Auckland je největším městským a hospodářským centrem Nového Zélandu. Důležité jsou přístavy, služby, obchod, vzdělávání a cestovní ruch. Jeho poloha mezi dvěma oceánskými směry podporuje námořní spojení."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Auckland = Nový Zéland, Severní ostrov, dva přístavy a sopečné pole. Oblast leží na aktivním rozhraní Pacifické a Australské desky."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Suva",
+    "country": "Fidži",
+    "continent": "Austrálie a Oceánie",
+    "region_key": "oceania",
+    "lat": -18.1248,
+    "lng": 178.4501,
+    "lesson": {
+      "intro": "Suva je hlavní město Fidži na jihovýchodním pobřeží ostrova Viti Levu v jihozápadním Tichém oceánu. Fidži je ostrovní stát Melanésie tvořený mnoha sopečnými ostrovy.",
+      "facts": [
+        {
+          "label": "Stát",
+          "value": "Fidži"
+        },
+        {
+          "label": "Světadíl",
+          "value": "Austrálie a Oceánie"
+        },
+        {
+          "label": "Poloha",
+          "value": "jihozápadní Tichý oceán, ostrov Viti Levu"
+        },
+        {
+          "label": "Význam",
+          "value": "hlavní město a přístav ostrovního státu"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Poloha a povrch",
+          "text": "Suva leží na jihovýchodním pobřeží Viti Levu, největšího ostrova Fidži. Vnitrozemí ostrova je hornaté a sopečného původu, pobřeží tvoří zátoky, nížiny a mangrovové oblasti."
+        },
+        {
+          "title": "Podnebí",
+          "text": "Převládá tropické oceánské podnebí s vysokými teplotami a vlhkostí po celý rok. Srážky jsou vydatnější na návětrných svazích a v některých obdobích se střídají vlhčí a sušší měsíce. Oblast mohou zasahovat tropické cyklony."
+        },
+        {
+          "title": "Vodstvo",
+          "text": "Ostrovem protékají krátké řeky, které odvádějí srážky z hornatého vnitrozemí k pobřeží. Mořské prostředí zahrnuje korálové útesy, laguny a pobřežní ekosystémy."
+        },
+        {
+          "title": "Příroda a krajina",
+          "text": "Přirozenou vegetaci tvoří tropické vlhké lesy, pobřežní mangrovy a další tropická společenstva. Korálové útesy patří k významným ekosystémům oblasti, ale jsou citlivé na oteplování oceánu a znečištění."
+        },
+        {
+          "title": "Obyvatelstvo a hospodářství",
+          "text": "Suva je správním, vzdělávacím a obchodním centrem Fidži. Význam má přístav, služby, rybolov a cestovní ruch. Ostrovní poloha znamená velkou závislost na námořní a letecké dopravě."
+        },
+        {
+          "title": "Co si zapamatovat",
+          "text": "Suva = Fidži, ostrov Viti Levu, jihozápadní Pacifik, tropické oceánské podnebí, korálové útesy a riziko tropických cyklonů."
+        }
+      ]
+    }
+  }
+]

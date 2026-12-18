@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GeoLearn · Učitel</title><link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body class="teacher-page">
+  <a class="back-link" href="{{ url_for('home') }}">← Zpět</a>
+  <main class="teacher-card">
+    <p class="eyebrow">PRO UČITELE</p><h1>Vytvořit hru</h1><p class="muted">Vyber oblast a počet kol. GeoLearn vytvoří kód, který pošleš žákům.</p>
+    <form id="create-game-form">
+      <label for="region">Oblast</label>
+      <select id="region" name="region">{% for key, label in regions.items() %}<option value="{{ key }}">{{ label }}</option>{% endfor %}</select>
+      <label for="rounds">Počet kol</label><select id="rounds" name="rounds"><option>3</option><option selected>5</option><option>8</option><option>10</option></select>
+      <button class="primary-btn" type="submit">Vytvořit kód hry</button>
+    </form>
+    <div id="created-code" class="code-result hidden" aria-live="polite"></div>
+    <p class="tiny-note">Prototyp zatím používá připravený seznam ukázkových lokalit. Vlastní výběr bodů a přehled výsledků třídy doplníme v další fázi.</p>
+  </main>
+  <script src="{{ url_for('static', filename='js/teacher.js') }}"></script>
+</body></html>

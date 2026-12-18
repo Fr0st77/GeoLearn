@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeoLearn · Hra</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <script>
+    window.GEOLEARN_DATA = {{ {'code': code, 'player': player, 'locations': locations, 'solo': solo}|tojson }};
+    window.GEOLEARN_MAPS_KEY = {{ maps_api_key|tojson }};
+  </script>
+</head>
+<body class="game-page">
+  <div id="panorama" class="panorama"></div>
+  <div class="game-vignette" id="game-vignette"></div>
+  <button class="hamburger" id="menu-toggle" aria-label="Otevřít menu"><span></span><span></span><span></span></button>
+  <div class="game-topline">
+    <span class="game-brand">GEOLEARN</span>
+    <span id="mode-label">{% if solo %}SAMOSTATNÁ HRA{% else %}KÓD {{ code }}{% endif %}</span>
+    <span id="round-label">KOLO 1 / {{ locations|length }}</span>
+    <span id="score-label">0 BODŮ</span>
+  </div>
+  <aside class="side-menu" id="side-menu">
+    <button class="close-menu" id="menu-close" aria-label="Zavřít">×</button>
+    <p class="eyebrow">MENU</p>
+    <a href="{{ url_for('home') }}" class="menu-back">← Návrat do menu</a>
+  </aside>
+  <div class="game-hint" id="game-hint">Prohlédni si panorama a označ odhad na mapě.</div>
+  <section class="guess-map-card" id="guess-map-card" aria-label="Mapa pro tipování">
+    <div id="guess-map" class="guess-map" aria-label="Interaktivní mapa světa"></div>
+    <div class="map-caption" id="map-caption">TVOJ TIP · NAJEĎ PRO ZVĚTŠENÍ</div>
+  </section>
+  <button class="primary-btn guess-btn" id="guess-button" disabled>Potvrdit tip</button>
+  <section class="result-panel hidden" id="result-panel">
+    <div class="eyebrow">VÝSLEDEK KOLA</div>
+    <h2 id="result-title">Správné místo</h2>
+    <p id="result-distance"></p>
+    <button class="secondary-btn" id="explain-button" type="button">Geografické vysvětlení</button>
+    <div class="lesson-text hidden" id="lesson-text"></div>
+    <button class="primary-btn" id="next-button" type="button">Další kolo</button>
+  </section>
+  <section class="final-summary hidden" id="final-summary">
+    <div class="final-summary-inner">
+      <p class="eyebrow">KONEC HRY</p>
+      <h1>Dobrá práce.</h1>
+      <p class="final-message" id="final-message"></p>
+      <div class="final-score-block">
+        <span>CELKOVÉ SKÓRE</span>
+        <strong id="final-score">0</strong>
+        <small>z <span id="final-maximum">0 bodů</span></small>
+      </div>
+      <div class="final-stats">
+        <div><span>Úspěšnost</span><strong id="final-percent">0 %</strong></div>
+        <div><span>Průměr na kolo</span><strong id="final-average">0 bodů</strong></div>
+        <div><span>Průměrná vzdálenost</span><strong id="final-distance">0 km</strong></div>
+      </div>
+      <div class="final-results-card">
+        <h2>Výsledky jednotlivých kol</h2>
+        <div id="final-rounds"></div>
+      </div>
+      <p class="score-note">Body se snižují exponenciálně podle vzdálenosti. Přesný tip získá 5 000 bodů; přibližně 1 000 km od cíle získá 3 352 bodů.</p>
+      <div class="final-actions">
+        <button class="primary-btn" id="summary-again" type="button">Hrát znovu</button>
+        <button class="secondary-btn" id="summary-home" type="button">Zpět do menu</button>
+      </div>
+    </div>
+  </section>
+  <div class="map-source-note">Street View: Google Maps · Tipovací mapa: OpenStreetMap</div>
+  {% if not maps_api_key %}<div class="api-warning">Chybí Google Maps API klíč. Nastav ho v souboru .env podle README.</div>{% endif %}
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+  {% if maps_api_key %}<script async defer src="https://maps.googleapis.com/maps/api/js?key={{ maps_api_key|urlencode }}&language=cs&region=CZ&callback=initGeoLearn"></script>{% endif %}
+</body></html>

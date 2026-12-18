@@ -1,0 +1,7 @@
+GeoLearn – informace k maturitnímu prototypu
+
+GeoLearn je návrh interaktivní výukové aplikace pro zeměpis inspirované hrami typu GeoGuessr. Hráč si prohlédne panorama skutečného místa, odhadne jeho polohu na mapě a následně uvidí správnou lokalitu, vzdálenost a bodové hodnocení.
+
+Současný prototyp obsahuje samostatnou hru, základ učitelského režimu s generováním herního kódu, mapu, Street View a předpřipravené geografické informace.
+
+Zatím jde o lokálně spustitelný prototyp. Pro použití celé třídou na různých zařízeních bude nutné aplikaci nasadit na server. Databáze lokalit i výukové texty jsou zatím ukázkové a AI funkce nejsou připojené.

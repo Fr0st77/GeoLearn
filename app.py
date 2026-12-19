@@ -8,12 +8,14 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 from flask import Flask, abort, jsonify, redirect, render_template, request, url_for
+from flask_socketio import SocketIO, emit
 
 BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(BASE_DIR / ".env")
 
 app = Flask(__name__)
 app.config["SECRET_KEY"] = os.getenv("FLASK_SECRET_KEY", "dev-only-change-this")
+socketio = SocketIO(app, async_mode="threading")
 app.config["GOOGLE_MAPS_API_KEY"] = os.getenv("GOOGLE_MAPS_API_KEY", "")
 DB_PATH = BASE_DIR / "geolearn.sqlite3"
 LOCATIONS_PATH = BASE_DIR / "data" / "locations.json"
@@ -54,6 +56,14 @@ def init_db() -> None:
 def make_code(length: int = 6) -> str:
     alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
     return "".join(secrets.choice(alphabet) for _ in range(length))
+
+# Multiplayer connection test
+@socketio.on("client_ping")
+def handle_client_ping(data):
+    emit("server_pong", {
+        "message": "Socket.IO connection works!",
+        "received": data
+    })
 
 
 @app.get("/")
@@ -153,4 +163,4 @@ def not_found(_error):
 
 if __name__ == "__main__":
     init_db()
-    app.run(host="127.0.0.1", port=5000, debug=True)
+    socketio.run(app, host="127.0.0.1", port=5000, debug=True)

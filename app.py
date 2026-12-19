@@ -8,7 +8,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 from flask import Flask, abort, jsonify, redirect, render_template, request, url_for
-from flask_socketio import SocketIO, emit
+from flask_socketio import SocketIO, emit, join_room
 
 BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(BASE_DIR / ".env")
@@ -42,15 +42,52 @@ def get_db() -> sqlite3.Connection:
 
 def init_db() -> None:
     with get_db() as db:
-        db.execute(
-            """CREATE TABLE IF NOT EXISTS games (
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS games (
                 code TEXT PRIMARY KEY,
                 region TEXT NOT NULL,
                 rounds INTEGER NOT NULL,
                 locations_json TEXT NOT NULL,
                 created_at TEXT DEFAULT CURRENT_TIMESTAMP
-            )"""
-        )
+            )
+        """)
+
+        # Add game type to existing databases
+        columns = {
+            row["name"]
+            for row in db.execute(
+                "PRAGMA table_info(games)"
+            ).fetchall()
+        }
+
+        if "game_type" not in columns:
+            db.execute("""
+                ALTER TABLE games
+                ADD COLUMN game_type TEXT NOT NULL DEFAULT 'standard'
+            """)
+
+        db.execute("""
+            CREATE TABLE IF NOT EXISTS game_players (
+                player_id TEXT PRIMARY KEY,
+                game_code TEXT NOT NULL,
+                display_name TEXT NOT NULL,
+                is_host INTEGER NOT NULL DEFAULT 0,
+                role TEXT NOT NULL CHECK (
+                    role IN ('player', 'spectator')
+                ),
+                score INTEGER NOT NULL DEFAULT 0,
+                connected INTEGER NOT NULL DEFAULT 0,
+                joined_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                FOREIGN KEY (game_code)
+                    REFERENCES games(code)
+                    ON DELETE CASCADE
+            )
+        """)
+
+        db.execute("""
+            CREATE INDEX IF NOT EXISTS idx_game_players_game_code
+            ON game_players(game_code)
+        """)
 
 
 def make_code(length: int = 6) -> str:
@@ -59,6 +96,115 @@ def make_code(length: int = 6) -> str:
 
 # Multiplayer connection test
 @socketio.on("client_ping")
+def get_room_players(code: str) -> list[dict]:
+    with get_db() as db:
+        rows = db.execute(
+            """
+            SELECT player_id, display_name, is_host, role, score, connected
+            FROM game_players
+            WHERE game_code = ?
+            ORDER BY is_host DESC, joined_at ASC
+            """,
+            (code,)
+        ).fetchall()
+
+    return [dict(row) for row in rows]
+
+
+@socketio.on("create_game_room")
+def handle_create_game_room(data):
+    payload = data if isinstance(data, dict) else {}
+
+    player_name = str(payload.get("player_name", "")).strip()[:24]
+    region = payload.get("region", "world")
+    game_type = payload.get("game_type", "standard")
+    host_role = payload.get("host_role", "player")
+
+    try:
+        rounds = int(payload.get("rounds", 5))
+    except (TypeError, ValueError):
+        emit("room_error", {"message": "Invalid number of rounds."})
+        return
+
+    if not player_name:
+        emit("room_error", {"message": "Enter your name."})
+        return
+
+    if region not in REGIONS:
+        emit("room_error", {"message": "Unknown region."})
+        return
+
+    if game_type not in ("standard", "classroom"):
+        emit("room_error", {"message": "Unknown game type."})
+        return
+
+    if host_role not in ("player", "spectator"):
+        emit("room_error", {"message": "Invalid host role."})
+        return
+
+    pool = (
+        LOCATIONS
+        if region == "world"
+        else [location for location in LOCATIONS
+              if location["region_key"] == region]
+    )
+
+    if not pool:
+        emit("room_error", {"message": "No locations available."})
+        return
+
+    rounds = max(1, min(rounds, len(pool)))
+    chosen = secrets.SystemRandom().sample(pool, rounds)
+
+    code = make_code()
+    player_id = request.sid
+
+    with get_db() as db:
+        while db.execute(
+            "SELECT 1 FROM games WHERE code = ?", (code,)
+        ).fetchone():
+            code = make_code()
+
+        db.execute(
+            """
+            INSERT INTO games
+            (code, region, rounds, locations_json, game_type)
+            VALUES (?, ?, ?, ?, ?)
+            """,
+            (
+                code,
+                region,
+                rounds,
+                json.dumps(chosen, ensure_ascii=False),
+                game_type
+            )
+        )
+
+        db.execute(
+            """
+            INSERT INTO game_players
+            (player_id, game_code, display_name, is_host, role, score, connected)
+            VALUES (?, ?, ?, 1, ?, 0, 1)
+            """,
+            (player_id, code, player_name, host_role)
+        )
+
+    join_room(code)
+
+    players = get_room_players(code)
+
+    emit("room_created", {
+        "code": code,
+        "game_type": game_type,
+        "region": REGIONS[region],
+        "rounds": rounds,
+        "host_role": host_role,
+        "players": players
+    }, to=request.sid)
+
+    emit("room_updated", {
+        "players": players
+    }, to=code)
 def handle_client_ping(data):
     emit("server_pong", {
         "message": "Socket.IO connection works!",
